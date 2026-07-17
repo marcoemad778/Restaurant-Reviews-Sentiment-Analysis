@@ -180,7 +180,9 @@ Before running the notebook for the first time, download the NLTK stopwords pack
 import nltk
 nltk.download('stopwords')
 ```
+## 🎯 Model Performance
 
+Accuracy:  0.73 %      
 ---
 
 ## 👨‍💻 Author
